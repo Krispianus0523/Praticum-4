@@ -1,0 +1,47 @@
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #333;
+  padding: 10px;
+}
+
+.navbar a {
+  background-color: chocolate;
+  color: white;
+  text-decoration: none;
+  padding: 14px 20px;
+  display: block;
+}
+
+header {
+  float: left;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 20px;
+  padding: 80px 20px 20px; /* supaya konten tidak tertutup header */
+}
+
+.sidebar {
+  background-color: #6BB9F8;
+  padding: 10px;
+}
+
+.sidebar-img {
+  display: block;
+  margin-top: 10px;
+  width: 100%;
+  height: auto;
+}
+
+.content {
+  background-color: #fafafa;
+  padding: 10px;
+}
